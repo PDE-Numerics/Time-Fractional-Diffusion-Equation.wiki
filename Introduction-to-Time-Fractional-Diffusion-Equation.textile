@@ -1,0 +1,19 @@
+Welcome to the Time-Fractional-Diffusion-Equation wiki!
+We provide an introduction to time-fractional diffusion equation.
+
+Time-fractional convection-diffusion equations arise in  modeling of anomalous diffusion where an
+additional velocity field or an external force field is present along with the anomalous diffusion.
+Metzler and Klafter \cite{metzler2000random} have derived the following fractional convection-diffusion
+equation,
+\begin{equation}\label{Intro1} %{eq12}
+\frac{\partial}{\partial
+t}u(x,t)=\ _0\mathcal{D}^{1-\gamma}_t\left[K_{\gamma}\frac{\partial^2
+u(x,t)}{\partial x^2}-A_{\gamma}\frac{\partial}{\partial
+x}\left\{v(x)u(x,t)\right\}\right].
+\end{equation}
+where $u(x,t)$ is called the propagator and it can be interpreted as a diffusing scalar (e.g. temperature,
+concentration, vorticity) or as the probability density function of locating a particle at position $x$ at
+time $t$; $v(x)$ stands for the velocity field or the force field; $_0\mathcal{D}^{1-\gamma}_t$ is the
+Riemann-Liouville fractional derivative of order $0 < \gamma < 1$ defined in Eq. \eqref{pre1};
+$K_{\gamma}$ and $A_{\gamma}$ are the generalized diffusion and the drift constants respectively
+and are defined in \cite{metzler2000random}.
